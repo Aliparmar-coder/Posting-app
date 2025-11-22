@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Signup Page -->
+<div id="signupPage" class="auth-page">
+  <h2>Signup</h2>
+  <input type="text" id="signupName" placeholder="Name">
+  <input type="email" id="signupEmail" placeholder="Email">
+  <input type="password" id="signupPassword" placeholder="Password">
+  <button onclick="signup()">Signup</button>
+  <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+</div>
+
+<!-- Login Page -->
+<div id="loginPage" class="auth-page" style="display:none;">
+  <h2>Login</h2>
+  <input type="email" id="loginEmail" placeholder="Email">
+  <input type="password" id="loginPassword" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p>Don't have an account? <span onclick="showSignup()">Signup</span></p>
+</div>
+
+<!-- Feed Page -->
+<div id="feedPage" style="display:none;">
+  <header>
+    <h1>Facebook</h1>
+    <div>
+      <span id="welcomeUser"></span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <div class="main-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Profile</h3>
+      <p id="profileName"></p>
+    </aside>
+
+    <!-- Feed -->
+    <section class="feed">
+
+      <!-- Create Post -->
+      <div class="create-post">
+        <textarea id="postText" placeholder="What's on your mind?"></textarea>
+        <input type="text" id="postImage" placeholder="Image URL (optional)">
+        <button onclick="createPost()">Post</button>
+      </div>
+
+      <!-- Posts Container -->
+      <div id="postsContainer"></div>
+    </section>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

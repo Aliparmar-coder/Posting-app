@@ -1,0 +1,37 @@
+*{box-sizing:border-box;}
+body{margin:0;font-family:Arial,sans-serif;background:#f0f2f5;}
+
+.auth-page{max-width:400px;margin:50px auto;background:white;padding:20px;border-radius:10px;text-align:center;}
+.auth-page input{width:80%;padding:10px;margin:10px 0;border-radius:5px;border:1px solid #ccc;}
+.auth-page button{padding:10px 20px;border:none;border-radius:5px;background:#1877f2;color:white;cursor:pointer;}
+.auth-page span{color:#1877f2;cursor:pointer;}
+
+header{background:#1877f2;color:white;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;}
+header button{margin-left:10px;padding:5px 10px;border:none;border-radius:5px;cursor:pointer;}
+
+.main-container{display:flex;padding:20px;}
+.sidebar{width:25%;background:white;padding:15px;border-radius:10px;margin-right:20px;}
+.feed{width:75%;}
+
+.create-post textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;resize:none;height:60px;}
+.create-post input{width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;margin-top:5px;}
+.create-post button{margin-top:5px;padding:10px 15px;border:none;border-radius:5px;background:#1877f2;color:white;cursor:pointer;}
+.create-post button:hover{background:#165ec6;}
+
+.post{background:white;padding:15px;border-radius:10px;margin-top:15px;}
+.post h4{margin:0; display:flex; justify-content: space-between; align-items:center;}
+.post p{margin:5px 0 10px 0;}
+.post img{max-width:100%;border-radius:10px;margin-top:5px;}
+
+.post .buttons{display:flex;gap:10px;margin-top:10px;}
+.post .buttons button{background:#e4e6eb;color:#050505;border:none;padding:5px 10px;border-radius:5px;cursor:pointer;}
+.post .buttons button:hover{background:#d8dadf;}
+
+.comments{margin-top:10px;border-top:1px solid #ccc;padding-top:5px;}
+.comments input{width:70%;padding:5px;border-radius:5px;border:1px solid #ccc;}
+.comments button{padding:5px 8px;border:none;border-radius:5px;background:#e4e6eb;cursor:pointer;}
+.comments button:hover{background:#d8dadf;}
+.comments p{margin:5px 0;}
+
+@media(max-width:500px){.main-container{flex-direction:column;}.feed{width:100%;}.sidebar{width:100%;margin-bottom:20px;}}
+
